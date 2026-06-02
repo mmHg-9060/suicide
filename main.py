@@ -7,6 +7,8 @@ import scenes.select_char
 import constants as co
 import system as sys
 
+import market as mk
+
 arcade.load_font("fonts/Mulmaru/Mulmaru.ttf")
 
 window = co.WINDOW
@@ -77,7 +79,7 @@ class MainMenuView(arcade.View):
             ui.Button([0, 0], co.START_WIDTH/10*7, (co.START_HEIGHT/6*4)/5*5, 200, 50, "START", arcade.color.WHITE, 20,
                       lambda: co.WINDOW.show_view(scenes.select_char.SelectCharScene()), False),
             ui.Button([0, 1], co.START_WIDTH/10*7, (co.START_HEIGHT/6*4) / 5 * 4, 200, 50, "CREDIT", arcade.color.WHITE, 20,
-                   lambda: print("Start"), False),
+                   lambda: co.WINDOW.show_view(mk.MarketView(1)), False),
             ui.Button([0, 2], co.START_WIDTH/10*7, (co.START_HEIGHT/6*4) / 5 * 3, 200, 50, "SETTING", arcade.color.WHITE, 20,
                    lambda: print("Start"), False),
             ui.Button([0, 2], co.START_WIDTH / 10 * 7, (co.START_HEIGHT /6*4) / 5 * 2, 200, 50, "EXIT", arcade.color.WHITE,

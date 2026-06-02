@@ -36,7 +36,7 @@ class SelectCharScene(arcade.View):
         ]
         self.buttons = [
             ui.Button( [0,0], co.START_WIDTH/10*1, co.START_HEIGHT/10*7, co.START_WIDTH/10*2,
-                       co.START_HEIGHT/10*4.8, " ", arcade.color.GRAY, 20,
+                       co.START_HEIGHT/10*4.8, "war", arcade.color.GRAY, 20,
                       lambda: print("war"), False, True),
             ui.Button([0, 1], co.START_WIDTH / 10 *3 , co.START_HEIGHT / 10 * 7, co.START_WIDTH / 10 * 2,
                       co.START_HEIGHT / 10 * 4.8, " ", arcade.color.GRAY, 20,

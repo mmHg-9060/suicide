@@ -66,10 +66,10 @@ class Button():
         else:
             arcade.draw_lbwh_rectangle_filled(self.x, self.y, self.w, self.h, self.color)
 
-        if self.center == False:
-            arcade.draw_text(self.text, self.x+self.w/2, self.y+self.h/2, self.color, self.font_size, anchor_x="center", anchor_y="center", font_name=co.MAIN_FONT)
-        else:
-            arcade.draw_text(self.text, self.x, self.y, self.color, self.font_size, anchor_x="center", anchor_y="center", font_name=co.MAIN_FONT)
+        # if self.center:
+        arcade.draw_text(self.text, self.x+self.w/2, self.y+self.h/2, self.color, self.font_size, anchor_x="center", anchor_y="center", font_name=co.MAIN_FONT)
+        # else:
+        #     arcade.draw_text(self.text, self.x, self.y, self.color, self.font_size, anchor_x="center", anchor_y="center", font_name=co.MAIN_FONT)
 
     def press(self, x: int, y: int, button: int, modifiers: int):
         if self.x <= x <= self.x+self.w and self.y <= y <= self.y+self.h:
